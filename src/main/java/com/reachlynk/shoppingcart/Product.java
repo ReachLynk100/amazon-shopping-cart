@@ -11,11 +11,11 @@ public class Product {
     public Product(String id, String name, BigDecimal price) {
 
         if (id == null || id.isBlank()) {
-            throw new IllegalArgumentException("Product ID is required");
+            throw new IllegalArgumentException("Product ID is necessary");
         }
 
         if (name == null || name.isBlank()) {
-            throw new IllegalArgumentException("Product name is required");
+            throw new IllegalArgumentException("Product name is necessary");
         }
 
         if (price == null || price.signum() < 0) {
